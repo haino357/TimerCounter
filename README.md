@@ -1,5 +1,7 @@
 # Tally Timer
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/YOUR_USERNAME)
+
 メニューバーに常駐する、タイマーと完了回数カウンターの macOS アプリです。
 タイマーが 1 回完了するたびにカウンターが 1 増えるので、ポモドーロのような「何セットやったか」を数える用途に使えます。
 
@@ -132,3 +134,9 @@ defaults delete io.github.haino357.timercounter
 | バージョン | 1.0.0 |
 | Bundle Identifier | `io.github.haino357.timercounter` |
 | ターゲット / スキーム | `TimerCounter` |
+
+## 応援する
+
+このアプリが役に立ったら、コーヒー 1 杯分の寄付で開発を応援していただけるとうれしいです ☕
+
+<a href="https://www.buymeacoffee.com/YOUR_USERNAME"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40"></a>
