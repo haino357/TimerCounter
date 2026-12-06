@@ -26,7 +26,7 @@
 ## インストール
 
 1. [GitHub Releases](https://github.com/haino357/TimerCounter/releases) から `Tally-Timer-1.0.0.zip` をダウンロードします。
-2. ZIP を展開し、`TimerCounter.app` を「アプリケーション」フォルダに移動します。
+2. ZIP を展開し、アプリを「アプリケーション」フォルダに移動します。`TimerCounter.app` という名前で展開された場合は、Finder で `Tally Timer.app` に変更できます。
 3. アプリを起動し、メニューバーのタイマー表示をクリックします。
 
 配布用アプリは Apple シリコンと Intel Mac の両方に対応しています。
@@ -45,12 +45,12 @@ xcodebuild -project TimerCounter.xcodeproj -scheme TimerCounter -configuration D
 ```
 
 ```bash
-open build/Build/Products/Debug/TimerCounter.app
+open "build/Build/Products/Debug/Tally Timer.app"
 ```
 
 ### ソースからインストールする
 
-次のスクリプトは Release ビルドを作り、`/Applications` に `TimerCounter.app` を入れます。
+次のスクリプトは Release ビルドを作り、`/Applications` に `Tally Timer.app` を入れます。
 
 ```bash
 scripts/install.sh
@@ -59,7 +59,7 @@ scripts/install.sh
 入れたあとは、Finder のアプリケーションフォルダや Spotlight（⌘Space で「Tally Timer」）から起動できます。ソースを変更したときは、もう一度実行すると入れ替わります。
 
 - インストール先を変えるには、引数でフォルダを指定します（例: `scripts/install.sh ~/Applications`）
-- アンインストールは `/Applications/TimerCounter.app` をゴミ箱に入れるだけです
+- アンインストールは `/Applications/Tally Timer.app` をゴミ箱に入れるだけです
 - ログイン時に自動で起動したい場合は、システム設定 →「一般」→「ログイン項目」に追加します
 
 このスクリプトは Xcode プロジェクトの Release 署名設定を使います。ソースからビルドする場合は、Xcode の `Signing & Capabilities` で利用可能な開発チームを選択してください。GitHub Releases の配布用アプリには Developer ID 署名と公証が付いています。

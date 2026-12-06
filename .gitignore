@@ -2,5 +2,6 @@
 build/
 DerivedData/
 /TimerCounter.app/
+/Tally Timer.app/
 xcuserdata/
 *.xcuserstate

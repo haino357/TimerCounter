@@ -6,13 +6,15 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 dest="${1:-/Applications}"
-app="build/Build/Products/Release/TimerCounter.app"
+app_name="Tally Timer.app"
+app="build/Build/Products/Release/$app_name"
+installed_app="$dest/$app_name"
 
 xcodebuild -project TimerCounter.xcodeproj -scheme TimerCounter \
     -configuration Release -derivedDataPath build -quiet build
 
 # 古いファイルが残らないよう、入れ替える
-rm -rf "$dest/TimerCounter.app"
-ditto "$app" "$dest/TimerCounter.app"
+rm -rf "$installed_app"
+ditto "$app" "$installed_app"
 
-echo "インストールしました: $dest/TimerCounter.app"
+echo "インストールしました: $installed_app"
